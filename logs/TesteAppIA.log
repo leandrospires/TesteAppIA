@@ -1,0 +1,187 @@
+2026-12-02T18:25:46.039-03:00  INFO 7500 --- [TesteAppIA] [main] c.l.T.TesteAppIaApplication              : Starting TesteAppIaApplication using Java 21.0.2 with PID 7500 (E:\desenv\w_teste_ia\TesteAppIA\target\classes started by leand in E:\desenv\w_teste_ia\TesteAppIA)
+2026-12-02T18:25:46.084-03:00  INFO 7500 --- [TesteAppIA] [main] c.l.T.TesteAppIaApplication              : No active profile set, falling back to 1 default profile: "default"
+2026-12-02T18:25:49.524-03:00  INFO 7500 --- [TesteAppIA] [main] o.s.b.t.TomcatWebServer                  : Tomcat initialized with port 8080 (http)
+2026-12-02T18:25:49.586-03:00  INFO 7500 --- [TesteAppIA] [main] o.a.c.c.StandardService                  : Starting service [Tomcat]
+2026-12-02T18:25:49.588-03:00  INFO 7500 --- [TesteAppIA] [main] o.a.c.c.StandardEngine                   : Starting Servlet engine: [Apache Tomcat/11.0.29]
+2026-12-02T18:25:49.725-03:00  INFO 7500 --- [TesteAppIA] [main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 3454 ms
+2026-12-02T18:25:51.043-03:00  INFO 7500 --- [TesteAppIA] [main] o.s.b.t.TomcatWebServer                  : Tomcat started on port 8080 (http) with context path '/'
+2026-12-02T18:25:51.060-03:00  INFO 7500 --- [TesteAppIA] [main] c.l.T.TesteAppIaApplication              : Started TesteAppIaApplication in 7.83 seconds (process running for 10.249)
+2026-12-02T18:25:51.074-03:00  INFO 7500 --- [TesteAppIA] [main] c.l.T.TesteAppIaApplication              : Aplicacao iniciada.
+2026-12-02T18:26:00.896-03:00  INFO 7500 --- [TesteAppIA] [http-nio-8080-exec-1] o.a.c.c.C.[.[.[/]                        : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-02T18:26:00.906-03:00  INFO 7500 --- [TesteAppIA] [http-nio-8080-exec-1] o.s.w.s.DispatcherServlet                : Initializing Servlet 'dispatcherServlet'
+2026-12-02T18:26:00.916-03:00  INFO 7500 --- [TesteAppIA] [http-nio-8080-exec-1] o.s.w.s.DispatcherServlet                : Completed initialization in 9 ms
+2026-12-02T18:26:01.100-03:00  INFO 7500 --- [TesteAppIA] [http-nio-8080-exec-1] c.l.T.DataHoraController                 : GET /api/data-hora concluido; data/hora retornada: 2026-12-02T18:26:01.096143800-03:00
+2026-12-02T18:28:48.114-03:00  INFO 9548 --- [TesteAppIA] [main] c.l.T.TesteAppIaApplication              : Starting TesteAppIaApplication using Java 21.0.2 with PID 9548 (E:\desenv\w_teste_ia\TesteAppIA\target\classes started by leand in E:\desenv\w_teste_ia\TesteAppIA)
+2026-12-02T18:28:48.153-03:00  INFO 9548 --- [TesteAppIA] [main] c.l.T.TesteAppIaApplication              : No active profile set, falling back to 1 default profile: "default"
+2026-12-02T18:28:54.278-03:00  INFO 9548 --- [TesteAppIA] [main] o.s.b.t.TomcatWebServer                  : Tomcat initialized with port 8080 (http)
+2026-12-02T18:28:54.333-03:00  INFO 9548 --- [TesteAppIA] [main] o.a.c.c.StandardService                  : Starting service [Tomcat]
+2026-12-02T18:28:54.333-03:00  INFO 9548 --- [TesteAppIA] [main] o.a.c.c.StandardEngine                   : Starting Servlet engine: [Apache Tomcat/11.0.29]
+2026-12-02T18:28:54.536-03:00  INFO 9548 --- [TesteAppIA] [main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 6087 ms
+2026-12-02T18:28:55.894-03:00  INFO 9548 --- [TesteAppIA] [main] o.s.b.t.TomcatWebServer                  : Tomcat started on port 8080 (http) with context path '/'
+2026-12-02T18:28:55.909-03:00  INFO 9548 --- [TesteAppIA] [main] c.l.T.TesteAppIaApplication              : Started TesteAppIaApplication in 11.154 seconds (process running for 15.116)
+2026-12-02T18:28:55.920-03:00  INFO 9548 --- [TesteAppIA] [main] c.l.T.TesteAppIaApplication              : Aplicacao iniciada.
+2026-12-02T18:29:23.013-03:00  INFO 9548 --- [TesteAppIA] [http-nio-8080-exec-1] o.a.c.c.C.[.[.[/]                        : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-02T18:29:23.017-03:00  INFO 9548 --- [TesteAppIA] [http-nio-8080-exec-1] o.s.w.s.DispatcherServlet                : Initializing Servlet 'dispatcherServlet'
+2026-12-02T18:29:23.025-03:00  INFO 9548 --- [TesteAppIA] [http-nio-8080-exec-1] o.s.w.s.DispatcherServlet                : Completed initialization in 2 ms
+2026-12-02T18:29:23.178-03:00  INFO 9548 --- [TesteAppIA] [http-nio-8080-exec-1] c.l.T.DataHoraController                 : GET /api/data-hora concluido; data/hora retornada: 02/12/2026 - 18:29
+2026-12-02T19:45:19.699-03:00  INFO 19696 --- [TesteAppIA] [main] c.l.T.TesteAppIaApplication              : Starting TesteAppIaApplication using Java 21.0.2 with PID 19696 (E:\desenv\w_teste_ia\TesteAppIA\target\classes started by leand in E:\desenv\w_teste_ia\TesteAppIA)
+2026-12-02T19:45:19.772-03:00  INFO 19696 --- [TesteAppIA] [main] c.l.T.TesteAppIaApplication              : No active profile set, falling back to 1 default profile: "default"
+2026-12-02T19:45:22.752-03:00  INFO 19696 --- [TesteAppIA] [main] o.s.b.t.TomcatWebServer                  : Tomcat initialized with port 8080 (http)
+2026-12-02T19:45:22.795-03:00  INFO 19696 --- [TesteAppIA] [main] o.a.c.c.StandardService                  : Starting service [Tomcat]
+2026-12-02T19:45:22.797-03:00  INFO 19696 --- [TesteAppIA] [main] o.a.c.c.StandardEngine                   : Starting Servlet engine: [Apache Tomcat/11.0.29]
+2026-12-02T19:45:22.964-03:00  INFO 19696 --- [TesteAppIA] [main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 2965 ms
+2026-12-02T19:45:23.272-03:00  INFO 19696 --- [TesteAppIA] [main] o.s.b.w.a.WelcomePageHandlerMapping      : Adding welcome page: class path resource [static/index.html]
+2026-12-02T19:45:24.209-03:00  INFO 19696 --- [TesteAppIA] [main] o.s.b.t.TomcatWebServer                  : Tomcat started on port 8080 (http) with context path '/'
+2026-12-02T19:45:24.223-03:00  INFO 19696 --- [TesteAppIA] [main] c.l.T.TesteAppIaApplication              : Started TesteAppIaApplication in 6.583 seconds (process running for 8.68)
+2026-12-02T19:45:24.231-03:00  INFO 19696 --- [TesteAppIA] [main] c.l.T.TesteAppIaApplication              : Aplicacao iniciada.
+2026-12-02T19:45:40.312-03:00  INFO 19696 --- [TesteAppIA] [http-nio-8080-exec-1] o.a.c.c.C.[.[.[/]                        : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-02T19:45:40.313-03:00  INFO 19696 --- [TesteAppIA] [http-nio-8080-exec-1] o.s.w.s.DispatcherServlet                : Initializing Servlet 'dispatcherServlet'
+2026-12-02T19:45:40.316-03:00  INFO 19696 --- [TesteAppIA] [http-nio-8080-exec-1] o.s.w.s.DispatcherServlet                : Completed initialization in 3 ms
+2026-12-02T19:45:40.441-03:00  INFO 19696 --- [TesteAppIA] [http-nio-8080-exec-1] c.l.T.DataHoraController                 : GET /api/data-hora concluido; data/hora retornada: 02/12/2026 - 19:45
+2026-12-02T19:52:09.969-03:00  INFO 19196 --- [TesteAppIA] [main] c.l.T.TesteAppIaApplication              : Starting TesteAppIaApplication using Java 21.0.2 with PID 19196 (E:\desenv\w_teste_ia\TesteAppIA\target\classes started by leand in E:\desenv\w_teste_ia\TesteAppIA)
+2026-12-02T19:52:10.067-03:00  INFO 19196 --- [TesteAppIA] [main] c.l.T.TesteAppIaApplication              : No active profile set, falling back to 1 default profile: "default"
+2026-12-02T19:52:12.879-03:00  INFO 19196 --- [TesteAppIA] [main] o.s.b.t.TomcatWebServer                  : Tomcat initialized with port 8080 (http)
+2026-12-02T19:52:12.960-03:00  INFO 19196 --- [TesteAppIA] [main] o.a.c.c.StandardService                  : Starting service [Tomcat]
+2026-12-02T19:52:12.961-03:00  INFO 19196 --- [TesteAppIA] [main] o.a.c.c.StandardEngine                   : Starting Servlet engine: [Apache Tomcat/11.0.29]
+2026-12-02T19:52:13.239-03:00  INFO 19196 --- [TesteAppIA] [main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 2953 ms
+2026-12-02T19:52:13.603-03:00  INFO 19196 --- [TesteAppIA] [main] o.s.b.w.a.WelcomePageHandlerMapping      : Adding welcome page: class path resource [static/index.html]
+2026-12-02T19:52:14.397-03:00  INFO 19196 --- [TesteAppIA] [main] o.s.b.t.TomcatWebServer                  : Tomcat started on port 8080 (http) with context path '/'
+2026-12-02T19:52:14.443-03:00  INFO 19196 --- [TesteAppIA] [main] c.l.T.TesteAppIaApplication              : Started TesteAppIaApplication in 6.472 seconds (process running for 8.356)
+2026-12-02T19:52:14.456-03:00  INFO 19196 --- [TesteAppIA] [main] c.l.T.TesteAppIaApplication              : Aplicacao iniciada.
+2026-12-02T19:52:23.578-03:00  INFO 19196 --- [TesteAppIA] [http-nio-8080-exec-1] o.a.c.c.C.[.[.[/]                        : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-02T19:52:23.579-03:00  INFO 19196 --- [TesteAppIA] [http-nio-8080-exec-1] o.s.w.s.DispatcherServlet                : Initializing Servlet 'dispatcherServlet'
+2026-12-02T19:52:23.581-03:00  INFO 19196 --- [TesteAppIA] [http-nio-8080-exec-1] o.s.w.s.DispatcherServlet                : Completed initialization in 2 ms
+2026-12-02T19:53:39.601-03:00  INFO 7684 --- [TesteAppIA] [main] c.l.T.TesteAppIaApplication              : Starting TesteAppIaApplication using Java 21.0.2 with PID 7684 (E:\desenv\w_teste_ia\TesteAppIA\target\classes started by leand in E:\desenv\w_teste_ia\TesteAppIA)
+2026-12-02T19:53:39.647-03:00  INFO 7684 --- [TesteAppIA] [main] c.l.T.TesteAppIaApplication              : No active profile set, falling back to 1 default profile: "default"
+2026-12-02T19:53:44.144-03:00  INFO 7684 --- [TesteAppIA] [main] o.s.b.t.TomcatWebServer                  : Tomcat initialized with port 8080 (http)
+2026-12-02T19:53:44.206-03:00  INFO 7684 --- [TesteAppIA] [main] o.a.c.c.StandardService                  : Starting service [Tomcat]
+2026-12-02T19:53:44.208-03:00  INFO 7684 --- [TesteAppIA] [main] o.a.c.c.StandardEngine                   : Starting Servlet engine: [Apache Tomcat/11.0.29]
+2026-12-02T19:53:44.364-03:00  INFO 7684 --- [TesteAppIA] [main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 4474 ms
+2026-12-02T19:53:44.868-03:00  INFO 7684 --- [TesteAppIA] [main] o.s.b.w.a.WelcomePageHandlerMapping      : Adding welcome page: class path resource [static/index.html]
+2026-12-02T19:53:46.252-03:00  INFO 7684 --- [TesteAppIA] [main] o.s.b.t.TomcatWebServer                  : Tomcat started on port 8080 (http) with context path '/'
+2026-12-02T19:53:46.284-03:00  INFO 7684 --- [TesteAppIA] [main] c.l.T.TesteAppIaApplication              : Started TesteAppIaApplication in 9.094 seconds (process running for 11.413)
+2026-12-02T19:53:46.295-03:00  INFO 7684 --- [TesteAppIA] [main] c.l.T.TesteAppIaApplication              : Aplicacao iniciada.
+2026-12-02T19:54:05.981-03:00  INFO 7684 --- [TesteAppIA] [http-nio-8080-exec-1] o.a.c.c.C.[.[.[/]                        : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-02T19:54:05.985-03:00  INFO 7684 --- [TesteAppIA] [http-nio-8080-exec-1] o.s.w.s.DispatcherServlet                : Initializing Servlet 'dispatcherServlet'
+2026-12-02T19:54:05.997-03:00  INFO 7684 --- [TesteAppIA] [http-nio-8080-exec-1] o.s.w.s.DispatcherServlet                : Completed initialization in 9 ms
+2026-12-02T19:58:20.423-03:00  INFO 12280 --- [TesteAppIA] [main] c.l.T.TesteAppIaApplication              : Starting TesteAppIaApplication using Java 21.0.2 with PID 12280 (E:\desenv\w_teste_ia\TesteAppIA\target\classes started by leand in E:\desenv\w_teste_ia\TesteAppIA)
+2026-12-02T19:58:20.453-03:00  INFO 12280 --- [TesteAppIA] [main] c.l.T.TesteAppIaApplication              : No active profile set, falling back to 1 default profile: "default"
+2026-12-02T19:58:23.222-03:00  INFO 12280 --- [TesteAppIA] [main] o.s.b.t.TomcatWebServer                  : Tomcat initialized with port 8080 (http)
+2026-12-02T19:58:23.280-03:00  INFO 12280 --- [TesteAppIA] [main] o.a.c.c.StandardService                  : Starting service [Tomcat]
+2026-12-02T19:58:23.281-03:00  INFO 12280 --- [TesteAppIA] [main] o.a.c.c.StandardEngine                   : Starting Servlet engine: [Apache Tomcat/11.0.29]
+2026-12-02T19:58:23.465-03:00  INFO 12280 --- [TesteAppIA] [main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 2806 ms
+2026-12-02T19:58:23.781-03:00  INFO 12280 --- [TesteAppIA] [main] o.s.b.w.a.WelcomePageHandlerMapping      : Adding welcome page: class path resource [static/index.html]
+2026-12-02T19:58:24.628-03:00  INFO 12280 --- [TesteAppIA] [main] o.s.b.t.TomcatWebServer                  : Tomcat started on port 8080 (http) with context path '/'
+2026-12-02T19:58:24.647-03:00  INFO 12280 --- [TesteAppIA] [main] c.l.T.TesteAppIaApplication              : Started TesteAppIaApplication in 6.137 seconds (process running for 8.308)
+2026-12-02T19:58:24.653-03:00  INFO 12280 --- [TesteAppIA] [main] c.l.T.TesteAppIaApplication              : Aplicacao iniciada.
+2026-12-02T19:58:32.798-03:00  INFO 12280 --- [TesteAppIA] [http-nio-8080-exec-1] o.a.c.c.C.[.[.[/]                        : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-02T19:58:32.800-03:00  INFO 12280 --- [TesteAppIA] [http-nio-8080-exec-1] o.s.w.s.DispatcherServlet                : Initializing Servlet 'dispatcherServlet'
+2026-12-02T19:58:32.803-03:00  INFO 12280 --- [TesteAppIA] [http-nio-8080-exec-1] o.s.w.s.DispatcherServlet                : Completed initialization in 1 ms
+2026-12-02T19:58:38.489-03:00  INFO 12280 --- [TesteAppIA] [http-nio-8080-exec-3] c.l.T.DataHoraController                 : GET /api/data-hora concluido; data/hora retornada: 02/12/2026 - 19:58
+2026-12-02T19:58:45.571-03:00  INFO 12280 --- [TesteAppIA] [http-nio-8080-exec-4] c.l.T.DataHoraController                 : GET /api/data-hora concluido; data/hora retornada: 02/12/2026 - 19:58
+2026-12-02T19:58:56.964-03:00  INFO 12280 --- [TesteAppIA] [http-nio-8080-exec-5] c.l.T.DataHoraController                 : GET /api/data-hora concluido; data/hora retornada: 02/12/2026 - 19:58
+2026-12-03T20:22:00.486-03:00  INFO 13352 --- [TesteAppIA] [main] c.l.T.TesteAppIaApplication              : Starting TesteAppIaApplication using Java 25.0.5.1 with PID 13352 (E:\desenv\w_teste_ia\TesteAppIA\target\classes started by leand in E:\desenv\w_teste_ia\TesteAppIA)
+2026-12-03T20:22:00.511-03:00  INFO 13352 --- [TesteAppIA] [main] c.l.T.TesteAppIaApplication              : No active profile set, falling back to 1 default profile: "default"
+2026-12-03T20:22:02.874-03:00  INFO 13352 --- [TesteAppIA] [main] o.s.b.t.TomcatWebServer                  : Tomcat initialized with port 8080 (http)
+2026-12-03T20:22:02.941-03:00  INFO 13352 --- [TesteAppIA] [main] o.a.c.c.StandardService                  : Starting service [Tomcat]
+2026-12-03T20:22:02.943-03:00  INFO 13352 --- [TesteAppIA] [main] o.a.c.c.StandardEngine                   : Starting Servlet engine: [Apache Tomcat/11.0.29]
+2026-12-03T20:22:03.206-03:00  INFO 13352 --- [TesteAppIA] [main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 2558 ms
+2026-12-03T20:22:03.666-03:00  INFO 13352 --- [TesteAppIA] [main] o.s.b.w.a.WelcomePageHandlerMapping      : Adding welcome page: class path resource [static/index.html]
+2026-12-03T20:22:04.385-03:00  INFO 13352 --- [TesteAppIA] [main] o.s.b.t.TomcatWebServer                  : Tomcat started on port 8080 (http) with context path '/'
+2026-12-03T20:22:04.420-03:00  INFO 13352 --- [TesteAppIA] [main] c.l.T.TesteAppIaApplication              : Started TesteAppIaApplication in 5.589 seconds (process running for 7.034)
+2026-12-03T20:22:04.434-03:00  INFO 13352 --- [TesteAppIA] [main] c.l.T.TesteAppIaApplication              : Aplicacao iniciada.
+2026-12-03T20:27:03.265-03:00  INFO 8560 --- [TesteAppIA] [main] c.l.T.TesteAppIaApplication              : Starting TesteAppIaApplication using Java 25.0.5.1 with PID 8560 (E:\desenv\w_teste_ia\TesteAppIA\target\classes started by leand in E:\desenv\w_teste_ia\TesteAppIA)
+2026-12-03T20:27:03.294-03:00  INFO 8560 --- [TesteAppIA] [main] c.l.T.TesteAppIaApplication              : No active profile set, falling back to 1 default profile: "default"
+2026-12-03T20:27:06.637-03:00  INFO 8560 --- [TesteAppIA] [main] o.s.b.t.TomcatWebServer                  : Tomcat initialized with port 8080 (http)
+2026-12-03T20:27:06.696-03:00  INFO 8560 --- [TesteAppIA] [main] o.a.c.c.StandardService                  : Starting service [Tomcat]
+2026-12-03T20:27:06.697-03:00  INFO 8560 --- [TesteAppIA] [main] o.a.c.c.StandardEngine                   : Starting Servlet engine: [Apache Tomcat/11.0.29]
+2026-12-03T20:27:06.869-03:00  INFO 8560 --- [TesteAppIA] [main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 3358 ms
+2026-12-03T20:27:07.205-03:00  INFO 8560 --- [TesteAppIA] [main] o.s.b.w.a.WelcomePageHandlerMapping      : Adding welcome page: class path resource [static/index.html]
+2026-12-03T20:27:08.007-03:00  INFO 8560 --- [TesteAppIA] [main] o.s.b.t.TomcatWebServer                  : Tomcat started on port 8080 (http) with context path '/'
+2026-12-03T20:27:08.053-03:00  INFO 8560 --- [TesteAppIA] [main] c.l.T.TesteAppIaApplication              : Started TesteAppIaApplication in 6.635 seconds (process running for 9.41)
+2026-12-03T20:27:08.089-03:00  INFO 8560 --- [TesteAppIA] [main] c.l.T.TesteAppIaApplication              : Aplicacao iniciada.
+2026-12-03T20:33:36.402-03:00  INFO 13608 --- [TesteAppIA] [main] c.l.T.TesteAppIaApplication              : Starting TesteAppIaApplication using Java 25.0.5.1 with PID 13608 (E:\desenv\w_teste_ia\TesteAppIA\target\classes started by leand in E:\desenv\w_teste_ia\TesteAppIA)
+2026-12-03T20:33:36.425-03:00  INFO 13608 --- [TesteAppIA] [main] c.l.T.TesteAppIaApplication              : No active profile set, falling back to 1 default profile: "default"
+2026-12-03T20:33:38.979-03:00  INFO 13608 --- [TesteAppIA] [main] o.s.b.t.TomcatWebServer                  : Tomcat initialized with port 8080 (http)
+2026-12-03T20:33:39.028-03:00  INFO 13608 --- [TesteAppIA] [main] o.a.c.c.StandardService                  : Starting service [Tomcat]
+2026-12-03T20:33:39.029-03:00  INFO 13608 --- [TesteAppIA] [main] o.a.c.c.StandardEngine                   : Starting Servlet engine: [Apache Tomcat/11.0.29]
+2026-12-03T20:33:39.144-03:00  INFO 13608 --- [TesteAppIA] [main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 2559 ms
+2026-12-03T20:33:39.412-03:00  INFO 13608 --- [TesteAppIA] [main] o.s.b.w.a.WelcomePageHandlerMapping      : Adding welcome page: class path resource [static/index.html]
+2026-12-03T20:33:40.040-03:00  INFO 13608 --- [TesteAppIA] [main] o.s.b.t.TomcatWebServer                  : Tomcat started on port 8080 (http) with context path '/'
+2026-12-03T20:33:40.069-03:00  INFO 13608 --- [TesteAppIA] [main] c.l.T.TesteAppIaApplication              : Started TesteAppIaApplication in 5.115 seconds (process running for 6.714)
+2026-12-03T20:33:40.091-03:00  INFO 13608 --- [TesteAppIA] [main] c.l.T.TesteAppIaApplication              : Aplicacao iniciada.
+2026-12-03T20:36:00.048-03:00  INFO 13608 --- [TesteAppIA] [scheduling-1] c.l.T.DataHoraController                 : GET /api/data-hora concluido; data/hora retornada: 03/12/2026 - 20:36
+2026-12-03T20:37:21.596-03:00  INFO 2164 --- [TesteAppIA] [main] c.l.T.TesteAppIaApplication              : Starting TesteAppIaApplication using Java 25.0.5.1 with PID 2164 (E:\desenv\w_teste_ia\TesteAppIA\target\classes started by leand in E:\desenv\w_teste_ia\TesteAppIA)
+2026-12-03T20:37:21.632-03:00  INFO 2164 --- [TesteAppIA] [main] c.l.T.TesteAppIaApplication              : No active profile set, falling back to 1 default profile: "default"
+2026-12-03T20:37:24.719-03:00  INFO 2164 --- [TesteAppIA] [main] o.s.b.t.TomcatWebServer                  : Tomcat initialized with port 8080 (http)
+2026-12-03T20:37:24.778-03:00  INFO 2164 --- [TesteAppIA] [main] o.a.c.c.StandardService                  : Starting service [Tomcat]
+2026-12-03T20:37:24.780-03:00  INFO 2164 --- [TesteAppIA] [main] o.a.c.c.StandardEngine                   : Starting Servlet engine: [Apache Tomcat/11.0.29]
+2026-12-03T20:37:24.916-03:00  INFO 2164 --- [TesteAppIA] [main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 2749 ms
+2026-12-03T20:37:25.307-03:00  INFO 2164 --- [TesteAppIA] [main] o.s.b.w.a.WelcomePageHandlerMapping      : Adding welcome page: class path resource [static/index.html]
+2026-12-03T20:37:26.061-03:00  INFO 2164 --- [TesteAppIA] [main] o.s.b.t.TomcatWebServer                  : Tomcat started on port 8080 (http) with context path '/'
+2026-12-03T20:37:26.108-03:00  INFO 2164 --- [TesteAppIA] [main] c.l.T.TesteAppIaApplication              : Started TesteAppIaApplication in 5.914 seconds (process running for 7.253)
+2026-12-03T20:37:26.143-03:00  INFO 2164 --- [TesteAppIA] [main] c.l.T.TesteAppIaApplication              : Aplicacao iniciada.
+2026-12-03T20:39:00.046-03:00  INFO 2164 --- [TesteAppIA] [scheduling-1] c.l.T.DataHoraController                 : EXEC: 
+2026-12-03T20:44:03.590-03:00  INFO 17880 --- [TesteAppIA] [main] c.l.T.TesteAppIaApplication              : Starting TesteAppIaApplication using Java 25.0.5.1 with PID 17880 (E:\desenv\w_teste_ia\TesteAppIA\target\classes started by leand in E:\desenv\w_teste_ia\TesteAppIA)
+2026-12-03T20:44:03.622-03:00  INFO 17880 --- [TesteAppIA] [main] c.l.T.TesteAppIaApplication              : No active profile set, falling back to 1 default profile: "default"
+2026-12-03T20:44:06.440-03:00  INFO 17880 --- [TesteAppIA] [main] o.s.b.t.TomcatWebServer                  : Tomcat initialized with port 8080 (http)
+2026-12-03T20:44:06.510-03:00  INFO 17880 --- [TesteAppIA] [main] o.a.c.c.StandardService                  : Starting service [Tomcat]
+2026-12-03T20:44:06.512-03:00  INFO 17880 --- [TesteAppIA] [main] o.a.c.c.StandardEngine                   : Starting Servlet engine: [Apache Tomcat/11.0.29]
+2026-12-03T20:44:06.685-03:00  INFO 17880 --- [TesteAppIA] [main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 2816 ms
+2026-12-03T20:44:07.103-03:00  INFO 17880 --- [TesteAppIA] [main] o.s.b.w.a.WelcomePageHandlerMapping      : Adding welcome page: class path resource [static/index.html]
+2026-12-03T20:44:07.886-03:00  INFO 17880 --- [TesteAppIA] [main] o.s.b.t.TomcatWebServer                  : Tomcat started on port 8080 (http) with context path '/'
+2026-12-03T20:44:07.914-03:00  INFO 17880 --- [TesteAppIA] [main] c.l.T.TesteAppIaApplication              : Started TesteAppIaApplication in 5.878 seconds (process running for 7.323)
+2026-12-03T20:44:07.922-03:00  INFO 17880 --- [TesteAppIA] [main] c.l.T.TesteAppIaApplication              : Aplicacao iniciada.
+2026-12-03T20:45:00.041-03:00  INFO 17880 --- [TesteAppIA] [scheduling-1] c.l.T.C.ConfigTeste                      : EXEC: 
+2026-12-03T20:48:21.648-03:00  INFO 7568 --- [TesteAppIA] [main] c.l.T.TesteAppIaApplication              : Starting TesteAppIaApplication using Java 25.0.5.1 with PID 7568 (E:\desenv\w_teste_ia\TesteAppIA\target\classes started by leand in E:\desenv\w_teste_ia\TesteAppIA)
+2026-12-03T20:48:21.679-03:00  INFO 7568 --- [TesteAppIA] [main] c.l.T.TesteAppIaApplication              : No active profile set, falling back to 1 default profile: "default"
+2026-12-03T20:48:26.824-03:00  INFO 7568 --- [TesteAppIA] [main] o.s.b.t.TomcatWebServer                  : Tomcat initialized with port 8080 (http)
+2026-12-03T20:48:27.033-03:00  INFO 7568 --- [TesteAppIA] [main] o.a.c.c.StandardService                  : Starting service [Tomcat]
+2026-12-03T20:48:27.034-03:00  INFO 7568 --- [TesteAppIA] [main] o.a.c.c.StandardEngine                   : Starting Servlet engine: [Apache Tomcat/11.0.29]
+2026-12-03T20:48:27.377-03:00  INFO 7568 --- [TesteAppIA] [main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 5386 ms
+2026-12-03T20:48:28.007-03:00  INFO 7568 --- [TesteAppIA] [main] o.s.b.w.a.WelcomePageHandlerMapping      : Adding welcome page: class path resource [static/index.html]
+2026-12-03T20:48:29.100-03:00  INFO 7568 --- [TesteAppIA] [main] o.s.b.t.TomcatWebServer                  : Tomcat started on port 8080 (http) with context path '/'
+2026-12-03T20:48:29.123-03:00  INFO 7568 --- [TesteAppIA] [main] c.l.T.TesteAppIaApplication              : Started TesteAppIaApplication in 9.346 seconds (process running for 11.613)
+2026-12-03T20:48:29.129-03:00  INFO 7568 --- [TesteAppIA] [main] c.l.T.TesteAppIaApplication              : Aplicacao iniciada.
+2026-12-03T20:51:00.044-03:00  INFO 7568 --- [TesteAppIA] [scheduling-1] c.l.T.C.ConfigTeste                      : EXEC: 03/12/2026 - 20:51
+2026-12-03T20:54:00.000-03:00  INFO 7568 --- [TesteAppIA] [scheduling-1] c.l.T.C.ConfigTeste                      : EXEC: 03/12/2026 - 20:54
+2026-12-03T20:57:00.003-03:00  INFO 7568 --- [TesteAppIA] [scheduling-1] c.l.T.C.ConfigTeste                      : EXEC: 03/12/2026 - 20:57
+2026-12-04T20:01:22.672-03:00  INFO 19520 --- [TesteAppIA] [main] c.l.T.TesteAppIaApplication              : Starting TesteAppIaApplication using Java 25.0.5.1 with PID 19520 (E:\desenv\w_teste_ia\TesteAppIA\target\classes started by leand in E:\desenv\w_teste_ia\TesteAppIA)
+2026-12-04T20:01:22.755-03:00  INFO 19520 --- [TesteAppIA] [main] c.l.T.TesteAppIaApplication              : No active profile set, falling back to 1 default profile: "default"
+2026-12-04T20:01:28.954-03:00  INFO 19520 --- [TesteAppIA] [main] o.s.b.t.TomcatWebServer                  : Tomcat initialized with port 8080 (http)
+2026-12-04T20:01:29.090-03:00  INFO 19520 --- [TesteAppIA] [main] o.a.c.c.StandardService                  : Starting service [Tomcat]
+2026-12-04T20:01:29.093-03:00  INFO 19520 --- [TesteAppIA] [main] o.a.c.c.StandardEngine                   : Starting Servlet engine: [Apache Tomcat/11.0.29]
+2026-12-04T20:01:29.308-03:00  INFO 19520 --- [TesteAppIA] [main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 6321 ms
+2026-12-04T20:01:29.736-03:00  INFO 19520 --- [TesteAppIA] [main] o.s.b.w.a.WelcomePageHandlerMapping      : Adding welcome page: class path resource [static/index.html]
+2026-12-04T20:01:31.276-03:00  INFO 19520 --- [TesteAppIA] [main] o.s.b.t.TomcatWebServer                  : Tomcat started on port 8080 (http) with context path '/'
+2026-12-04T20:01:31.394-03:00  INFO 19520 --- [TesteAppIA] [main] c.l.T.TesteAppIaApplication              : Started TesteAppIaApplication in 10.464 seconds (process running for 12.45)
+2026-12-04T20:01:31.402-03:00  INFO 19520 --- [TesteAppIA] [main] c.l.T.TesteAppIaApplication              : Aplicacao iniciada.
+2026-12-04T20:01:34.376-03:00  INFO 19520 --- [TesteAppIA] [http-nio-8080-exec-1] o.a.c.c.C.[.[.[/]                        : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-04T20:01:34.377-03:00  INFO 19520 --- [TesteAppIA] [http-nio-8080-exec-1] o.s.w.s.DispatcherServlet                : Initializing Servlet 'dispatcherServlet'
+2026-12-04T20:01:34.381-03:00  INFO 19520 --- [TesteAppIA] [http-nio-8080-exec-1] o.s.w.s.DispatcherServlet                : Completed initialization in 3 ms
+2026-12-04T20:10:00.739-03:00  INFO 19872 --- [TesteAppIA] [main] c.l.T.TesteAppIaApplication              : Starting TesteAppIaApplication using Java 25.0.5.1 with PID 19872 (E:\desenv\w_teste_ia\TesteAppIA\target\classes started by leand in E:\desenv\w_teste_ia\TesteAppIA)
+2026-12-04T20:10:00.782-03:00  INFO 19872 --- [TesteAppIA] [main] c.l.T.TesteAppIaApplication              : No active profile set, falling back to 1 default profile: "default"
+2026-12-04T20:10:03.915-03:00  INFO 19872 --- [TesteAppIA] [main] o.s.b.t.TomcatWebServer                  : Tomcat initialized with port 8080 (http)
+2026-12-04T20:10:04.022-03:00  INFO 19872 --- [TesteAppIA] [main] o.a.c.c.StandardService                  : Starting service [Tomcat]
+2026-12-04T20:10:04.054-03:00  INFO 19872 --- [TesteAppIA] [main] o.a.c.c.StandardEngine                   : Starting Servlet engine: [Apache Tomcat/11.0.29]
+2026-12-04T20:10:04.234-03:00  INFO 19872 --- [TesteAppIA] [main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 3242 ms
+2026-12-04T20:10:04.562-03:00  INFO 19872 --- [TesteAppIA] [main] o.s.b.w.a.WelcomePageHandlerMapping      : Adding welcome page: class path resource [static/index.html]
+2026-12-04T20:10:05.249-03:00  INFO 19872 --- [TesteAppIA] [main] o.s.b.t.TomcatWebServer                  : Tomcat started on port 8080 (http) with context path '/'
+2026-12-04T20:10:05.276-03:00  INFO 19872 --- [TesteAppIA] [main] c.l.T.TesteAppIaApplication              : Started TesteAppIaApplication in 5.977 seconds (process running for 7.561)
+2026-12-04T20:10:05.291-03:00  INFO 19872 --- [TesteAppIA] [main] c.l.T.TesteAppIaApplication              : Aplicacao iniciada.
+2026-12-04T20:10:08.085-03:00  INFO 19872 --- [TesteAppIA] [http-nio-8080-exec-1] o.a.c.c.C.[.[.[/]                        : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-04T20:10:08.086-03:00  INFO 19872 --- [TesteAppIA] [http-nio-8080-exec-1] o.s.w.s.DispatcherServlet                : Initializing Servlet 'dispatcherServlet'
+2026-12-04T20:10:08.092-03:00  INFO 19872 --- [TesteAppIA] [http-nio-8080-exec-1] o.s.w.s.DispatcherServlet                : Completed initialization in 6 ms
+2026-12-04T20:13:39.739-03:00  INFO 15688 --- [TesteAppIA] [main] c.l.T.TesteAppIaApplication              : Starting TesteAppIaApplication using Java 25.0.5.1 with PID 15688 (E:\desenv\w_teste_ia\TesteAppIA\target\classes started by leand in E:\desenv\w_teste_ia\TesteAppIA)
+2026-12-04T20:13:39.770-03:00  INFO 15688 --- [TesteAppIA] [main] c.l.T.TesteAppIaApplication              : No active profile set, falling back to 1 default profile: "default"
+2026-12-04T20:13:43.722-03:00  INFO 15688 --- [TesteAppIA] [main] o.s.b.t.TomcatWebServer                  : Tomcat initialized with port 8080 (http)
+2026-12-04T20:13:43.786-03:00  INFO 15688 --- [TesteAppIA] [main] o.a.c.c.StandardService                  : Starting service [Tomcat]
+2026-12-04T20:13:43.797-03:00  INFO 15688 --- [TesteAppIA] [main] o.a.c.c.StandardEngine                   : Starting Servlet engine: [Apache Tomcat/11.0.29]
+2026-12-04T20:13:44.015-03:00  INFO 15688 --- [TesteAppIA] [main] b.w.c.s.WebApplicationContextInitializer : Root WebApplicationContext: initialization completed in 4026 ms
+2026-12-04T20:13:44.730-03:00  INFO 15688 --- [TesteAppIA] [main] o.s.b.w.a.WelcomePageHandlerMapping      : Adding welcome page: class path resource [static/index.html]
+2026-12-04T20:13:45.301-03:00  INFO 15688 --- [TesteAppIA] [main] o.s.b.t.TomcatWebServer                  : Tomcat started on port 8080 (http) with context path '/'
+2026-12-04T20:13:45.319-03:00  INFO 15688 --- [TesteAppIA] [main] c.l.T.TesteAppIaApplication              : Started TesteAppIaApplication in 7.155 seconds (process running for 8.855)
+2026-12-04T20:13:45.327-03:00  INFO 15688 --- [TesteAppIA] [main] c.l.T.TesteAppIaApplication              : Aplicacao iniciada.
+2026-12-04T20:13:59.655-03:00  INFO 15688 --- [TesteAppIA] [http-nio-8080-exec-1] o.a.c.c.C.[.[.[/]                        : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-04T20:13:59.656-03:00  INFO 15688 --- [TesteAppIA] [http-nio-8080-exec-1] o.s.w.s.DispatcherServlet                : Initializing Servlet 'dispatcherServlet'
+2026-12-04T20:13:59.659-03:00  INFO 15688 --- [TesteAppIA] [http-nio-8080-exec-1] o.s.w.s.DispatcherServlet                : Completed initialization in 3 ms

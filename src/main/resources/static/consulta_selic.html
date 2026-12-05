@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Consulta Selic</title>
+</head>
+<body>
+	<h1>Consulta Selic</h1>
+	<form>
+		<label for="valor">Valor (0 a 100, até duas casas decimais)</label>
+		<input id="valor" name="valor" type="number" min="0" max="100" step="0.01" required>
+		<button id="realizar-consulta" type="button">Realizar Consulta</button>
+	</form>
+	<p id="resultado-consulta" role="status" aria-live="polite"></p>
+	<a href="index.html">Voltar para a página inicial</a>
+	<script>
+		const campoValor = document.getElementById("valor");
+		const botaoConsulta = document.getElementById("realizar-consulta");
+		const resultadoConsulta = document.getElementById("resultado-consulta");
+
+		botaoConsulta.addEventListener("click", async () => {
+			botaoConsulta.disabled = true;
+			resultadoConsulta.textContent = "Consultando taxa Selic...";
+
+			try {
+				const response = await fetch("/api/consulta-selic");
+				if (!response.ok) {
+					throw new Error(`O serviço respondeu com status ${response.status}.`);
+				}
+
+				const resultado = await response.json();
+				if (typeof resultado.valor !== "number" || !Number.isFinite(resultado.valor)) {
+					throw new Error("O serviço não retornou um valor válido para a taxa Selic.");
+				}
+
+				campoValor.value = resultado.valor.toFixed(2);
+				resultadoConsulta.textContent = "Taxa Selic atualizada.";
+			} catch (error) {
+				console.error("Erro ao consultar a taxa Selic:", error);
+				resultadoConsulta.textContent = "Não foi possível consultar a taxa Selic. Tente novamente.";
+			} finally {
+				botaoConsulta.disabled = false;
+			}
+		});
+	</script>
+</body>
+</html>
