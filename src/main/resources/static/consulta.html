@@ -6,22 +6,28 @@
 	<title>Consulta Selic</title>
 </head>
 <body>
-	<h1>Consulta Selic</h1>
+	<h1>Consulta Taxas</h1>
 	<form>
-		<label for="valor">Valor (0 a 100, até duas casas decimais)</label>
+		<label for="valor">Selic</label>
 		<input id="valor" name="valor" type="number" min="0" max="100" step="0.01" required>
+		<label for="cdi">CDI</label>
+		<input id="cdi" name="cdi" type="number" min="0" max="100" step="0.01" required>
+		<label for="ipca">IPCA</label>
+		<input id="ipca" name="ipca" type="number" min="0" max="100" step="0.01" required>
 		<button id="realizar-consulta" type="button">Realizar Consulta</button>
 	</form>
 	<p id="resultado-consulta" role="status" aria-live="polite"></p>
 	<a href="index.html">Voltar para a página inicial</a>
 	<script>
 		const campoValor = document.getElementById("valor");
+		const campoCdi = document.getElementById("cdi");
+		const campoIpca = document.getElementById("ipca");
 		const botaoConsulta = document.getElementById("realizar-consulta");
 		const resultadoConsulta = document.getElementById("resultado-consulta");
 
 		botaoConsulta.addEventListener("click", async () => {
 			botaoConsulta.disabled = true;
-			resultadoConsulta.textContent = "Consultando taxa Selic...";
+			resultadoConsulta.textContent = "Consultando taxas Selic, CDI e IPCA...";
 
 			try {
 				const response = await fetch("/api/consulta-selic");
@@ -30,15 +36,18 @@
 				}
 
 				const resultado = await response.json();
-				if (typeof resultado.valor !== "number" || !Number.isFinite(resultado.valor)) {
-					throw new Error("O serviço não retornou um valor válido para a taxa Selic.");
+				if (![resultado.valor, resultado.cdi, resultado.ipca]
+						.every(valor => typeof valor === "number" && Number.isFinite(valor))) {
+					throw new Error("O serviço não retornou valores válidos para todas as taxas.");
 				}
 
 				campoValor.value = resultado.valor.toFixed(2);
-				resultadoConsulta.textContent = "Taxa Selic atualizada.";
+				campoCdi.value = resultado.cdi.toFixed(2);
+				campoIpca.value = resultado.ipca.toFixed(2);
+				resultadoConsulta.textContent = "Taxas atualizadas.";
 			} catch (error) {
-				console.error("Erro ao consultar a taxa Selic:", error);
-				resultadoConsulta.textContent = "Não foi possível consultar a taxa Selic. Tente novamente.";
+				console.error("Erro ao consultar as taxas:", error);
+				resultadoConsulta.textContent = "Não foi possível consultar as taxas. Tente novamente.";
 			} finally {
 				botaoConsulta.disabled = false;
 			}
